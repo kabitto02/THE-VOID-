@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A beginner-friendly roadmap from Python foundations to AI engineering, with free learning resources, projects, notes and study tips.">
+<title>AI Engineer Roadmap | Zero to AI</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#0d1524;--text:#edf3ff;--muted:#a8b6ce;--line:#263550;--accent:#82aaff;--green:#6ee7b7;--yellow:#fcd889}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#15294b 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:#a9c5ff;text-decoration:none}a:hover{text-decoration:underline}.wrap{max-width:1100px;margin:auto;padding:0 22px}
+header{padding:68px 0 46px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--green);font-weight:700;letter-spacing:.13em;text-transform:uppercase;font-size:.78rem}
+h1{font-size:clamp(2.5rem,7vw,5rem);line-height:1.04;letter-spacing:-.045em;margin:12px 0 18px}h1 span{color:var(--accent)}.lead{max-width:760px;color:var(--muted);font-size:1.13rem}
+.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:24px}.pill{border:1px solid var(--line);border-radius:99px;padding:5px 12px;color:#c8d7f1;font-size:.86rem}
+nav{position:sticky;top:0;background:#080d18eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}.nav{display:flex;gap:18px;overflow:auto;padding:12px 0;white-space:nowrap;font-size:.9rem}
+section{padding:42px 0;border-bottom:1px solid var(--line)}h2{font-size:1.8rem;letter-spacing:-.025em;margin:0 0 8px}h3{margin:0 0 8px;font-size:1.18rem}.sub{color:var(--muted);margin:0 0 22px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,var(--panel),var(--panel2));border:1px solid var(--line);border-radius:18px;padding:21px}.card p{color:var(--muted);margin:8px 0}.tag{display:inline-block;color:var(--green);font-size:.78rem;font-weight:700;margin-bottom:8px}.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.btn{display:inline-block;background:#1d3152;border:1px solid #38547e;padding:8px 12px;border-radius:10px;font-size:.9rem}.btn:hover{background:#29436d;text-decoration:none}.note{border-left:3px solid var(--accent);padding:12px 16px;background:#111d31;border-radius:0 12px 12px 0;color:#d7e3f7;margin:18px 0}.warn{border-left-color:var(--yellow)}ol,ul{padding-left:22px}li{margin:6px 0}.timeline{display:grid;gap:12px}.step{display:grid;grid-template-columns:130px 1fr;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px}.time{color:var(--green);font-weight:750}.small{font-size:.9rem;color:var(--muted)}.checklist label{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #22304a;cursor:pointer}.checklist input{margin-top:7px;accent-color:#82aaff;transform:scale(1.15)}.progress{height:9px;background:#25334d;border-radius:9px;overflow:hidden;margin:10px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,#6ee7b7,#82aaff);transition:width .2s}table{width:100%;border-collapse:collapse;margin:14px 0}th,td{text-align:left;padding:11px;border-bottom:1px solid var(--line);vertical-align:top}th{color:#c6d8f8}footer{padding:32px 0 48px;color:var(--muted);font-size:.9rem}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.step{grid-template-columns:1fr;gap:3px}header{padding-top:48px}table{font-size:.9rem}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="eyebrow">A practical learning guide · Beginner to AI engineering</div>
+<h1>ZERO TO <span>AI</span><br>ENGINEER</h1>
+<p class="lead">A clear, realistic roadmap for learning artificial intelligence from the beginning. Build strong foundations in Python, maths, machine learning, deep learning, generative AI and cloud deployment—with official learning links, project ideas, notes and study tips.</p>
+<div class="pills"><span class="pill">Beginner-friendly</span><span class="pill">1 hour a day plan</span><span class="pill">Free-first resources</span><span class="pill">Project-focused</span></div>
+</div></header>
+<nav><div class="wrap nav">
+<a href="#start">Start here</a><a href="#roadmap">Roadmap</a><a href="#courses">Course links</a><a href="#projects">Projects</a><a href="#notes">Notes & tips</a><a href="#tracker">Progress tracker</a><a href="#future">Higher studies</a>
+</div></nav>
+<main class="wrap">
+<section id="start"><h2>Start here: what is NVIDIA and AI?</h2><p class="sub">You do not need to know these terms before you begin. Learn them one at a time.</p>
+<div class="grid">
+<div class="card"><h3>Artificial Intelligence (AI)</h3><p>A broad field focused on making computer systems perform tasks that usually require human-like abilities, such as understanding language, recognising images or making predictions.</p></div>
+<div class="card"><h3>Machine Learning (ML)</h3><p>A part of AI where computers learn patterns from examples and data instead of being programmed with every rule.</p></div>
+<div class="card"><h3>Deep Learning</h3><p>A type of machine learning that uses multi-layered neural networks to learn complex patterns from data.</p></div>
+<div class="card"><h3>Generative AI</h3><p>AI that can generate new content, such as text, images, audio or code, based on patterns learned during training.</p></div>
+<div class="card"><h3>GPU</h3><p>A processor designed to perform many calculations in parallel. GPUs are useful for graphics and many AI workloads.</p></div>
+<div class="card"><h3>NVIDIA & CUDA</h3><p>NVIDIA makes GPUs and software platforms used in AI computing. CUDA is NVIDIA's platform and programming model for using compatible NVIDIA GPUs.</p></div>
+</div>
+<div class="note"><strong>Important:</strong> NVIDIA is a technology company, not a course. Its Deep Learning Institute (DLI) and developer resources provide training. You can learn AI without owning an NVIDIA GPU.</div>
+</section>
+<section id="roadmap"><h2>Your learning roadmap</h2><p class="sub">A suggested sequence, not a strict deadline. Take longer whenever you need to understand a topic properly.</p>
+<div class="timeline">
+<div class="step"><div class="time">Month 1<br>AI basics</div><div><h3>Understand AI and computing</h3><ul><li>AI vs ML vs deep learning vs generative AI.</li><li>What data, algorithms, models and training mean.</li><li>What CPUs, GPUs and cloud computing do.</li><li>Explore introductory NVIDIA material.</li></ul><p class="small">Milestone: explain these terms in your own words.</p></div></div>
+<div class="step"><div class="time">Months 2–3<br>Python</div><div><h3>Learn programming properly</h3><ul><li>Variables, data types, operators and input/output.</li><li>Conditions, loops, lists, tuples and dictionaries.</li><li>Functions, strings, files and basic debugging.</li><li>Then learn basic object-oriented programming.</li></ul><p class="small">Tools: Python, Google Colab or Jupyter Notebook.</p></div></div>
+<div class="step"><div class="time">Months 3–5<br>Maths & data</div><div><h3>Build the maths foundation</h3><ul><li>Algebra, graphs, functions and equations.</li><li>Statistics: mean, median, variance and distributions.</li><li>Probability and basic linear algebra: vectors and matrices.</li><li>Learn NumPy, Pandas and Matplotlib.</li></ul><p class="small">Milestone: load a small dataset, analyse it and make a graph.</p></div></div>
+<div class="step"><div class="time">Months 5–7<br>Machine learning</div><div><h3>Teach models to learn from data</h3><ul><li>Supervised and unsupervised learning.</li><li>Regression, classification and clustering.</li><li>Training/test sets, accuracy and evaluation.</li><li>Overfitting, underfitting and data quality.</li></ul><p class="small">Tool: scikit-learn.</p></div></div>
+<div class="step"><div class="time">Months 7–9<br>Deep learning</div><div><h3>Learn neural networks and PyTorch</h3><ul><li>Neurons, layers, weights, loss and optimisation.</li><li>Neural networks and backpropagation concepts.</li><li>Computer vision and image classification.</li><li>Start PyTorch and use a beginner NVIDIA DLI course when ready.</li></ul><p class="small">Milestone: train and evaluate a small image classifier.</p></div></div>
+<div class="step"><div class="time">Months 9–10<br>Generative AI</div><div><h3>Understand modern generative models</h3><ul><li>Large Language Models (LLMs) and transformers.</li><li>Tokens, embeddings, context and prompts.</li><li>Retrieval-Augmented Generation (RAG) basics.</li><li>Use APIs safely and understand model limitations.</li></ul></div></div>
+<div class="step"><div class="time">Months 10–11<br>Cloud & software</div><div><h3>Make an AI project usable</h3><ul><li>Git and GitHub, APIs and basic Linux.</li><li>Cloud computing, servers and databases.</li><li>Deploy a small app or model demo.</li><li>Learn GPU/CUDA concepts after understanding the fundamentals.</li></ul></div></div>
+<div class="step"><div class="time">Month 12+<br>Portfolio</div><div><h3>Build, document and improve projects</h3><ul><li>Choose a specialisation: NLP, computer vision, robotics or applied ML.</li><li>Build 2–4 meaningful projects.</li><li>Write clear READMEs explaining data, method, results and limitations.</li><li>Keep learning and improve projects from feedback.</li></ul></div></div>
+</div>
+<div class="note warn"><strong>Reality check:</strong> Twelve months is a starting roadmap, not a promise that you will become job-ready in one year. Strong AI engineering takes sustained practice over several years.</div>
+</section>
+<section id="courses"><h2>Official learning links</h2><p class="sub">Start with beginner resources. Check each course page for current access, age requirements, certificate rules and any fees before enrolling.</p>
+<div class="grid">
+<div class="card"><div class="tag">NVIDIA · Start with AI basics</div><h3>NVIDIA Training & DLI</h3><p>Explore self-paced AI, deep learning, generative AI and GPU-computing courses. Some courses are free; others are paid. Certificates or certificates of competency depend on the course.</p><div class="links"><a class="btn" href="https://www.nvidia.com/en-us/training/" target="_blank" rel="noopener">NVIDIA Training</a><a class="btn" href="https://developer.nvidia.com/educational-resources" target="_blank" rel="noopener">NVIDIA Education</a></div></div>
+<div class="card"><div class="tag">Python · Essential foundation</div><h3>Python & Google Colab</h3><p>Use the official Python tutorial as a reference. Colab lets you run notebooks in a browser without setting up a local development environment.</p><div class="links"><a class="btn" href="https://docs.python.org/3/tutorial/" target="_blank" rel="noopener">Python tutorial</a><a class="btn" href="https://colab.research.google.com/" target="_blank" rel="noopener">Google Colab</a></div></div>
+<div class="card"><div class="tag">Maths · Build foundations</div><h3>Khan Academy</h3><p>Free lessons and practice for algebra, statistics, probability and linear algebra foundations. Work at your own pace.</p><div class="links"><a class="btn" href="https://www.khanacademy.org/math" target="_blank" rel="noopener">Math courses</a></div></div>
+<div class="card"><div class="tag">Machine learning</div><h3>Google Machine Learning Crash Course</h3><p>Practical introduction to core machine-learning concepts, exercises and interactive visualisations. Best after basic Python and algebra.</p><div class="links"><a class="btn" href="https://developers.google.com/machine-learning/crash-course" target="_blank" rel="noopener">Open course</a></div></div>
+<div class="card"><div class="tag">Machine learning · Practice</div><h3>scikit-learn</h3><p>Official documentation and tutorials for classical machine learning in Python, including preprocessing, model fitting and evaluation.</p><div class="links"><a class="btn" href="https://scikit-learn.org/stable/getting_started.html" target="_blank" rel="noopener">Getting started</a></div></div>
+<div class="card"><div class="tag">Deep learning</div><h3>PyTorch Tutorials</h3><p>Official tutorials for tensors, datasets, model building, automatic differentiation and training neural networks.</p><div class="links"><a class="btn" href="https://pytorch.org/tutorials/" target="_blank" rel="noopener">PyTorch tutorials</a></div></div>
+<div class="card"><div class="tag">NVIDIA · Later stage</div><h3>Fundamentals of Deep Learning</h3><p>NVIDIA-related training material for practical deep learning. Check the current provider page for prerequisites, availability and the exact credential offered.</p><div class="links"><a class="btn" href="https://www.nvidia.com/en-us/training/" target="_blank" rel="noopener">Find on NVIDIA Training</a></div></div>
+<div class="card"><div class="tag">Generative AI</div><h3>Microsoft Generative AI for Beginners</h3><p>A free open-source curriculum with lessons and code examples. It is a learning resource, not a free Microsoft professional certification.</p><div class="links"><a class="btn" href="https://github.com/microsoft/generative-ai-for-beginners" target="_blank" rel="noopener">Open curriculum</a></div></div>
+<div class="card"><div class="tag">Cloud · Later stage</div><h3>AWS Skill Builder</h3><p>Learn cloud foundations and AI services. Some learning content is free; labs, subscriptions, exams or credentials may have separate conditions or costs.</p><div class="links"><a class="btn" href="https://skillbuilder.aws/" target="_blank" rel="noopener">AWS Skill Builder</a></div></div>
+<div class="card"><div class="tag">Code portfolio</div><h3>GitHub Skills</h3><p>Learn GitHub workflows and keep your projects, code and documentation organised in a public portfolio when appropriate.</p><div class="links"><a class="btn" href="https://skills.github.com/" target="_blank" rel="noopener">GitHub Skills</a></div></div>
+</div>
+<div class="note"><strong>Certificate advice:</strong> Do not assume that every free course gives a free certificate. Some provide a completion record or digital badge; some charge for an exam or verified certificate; others provide learning material only. Check the specific course's credential policy before you begin.</div>
+</section>
+<section id="projects"><h2>Projects to build as you progress</h2><p class="sub">Projects prove that you can apply what you learned. Use public, non-sensitive sample datasets and explain your results honestly.</p>
+<div class="grid">
+<div class="card"><h3>1. Python mini-projects</h3><p>Calculator, quiz app, number guessing game, file organiser.</p><span class="small">Skills: variables, conditions, loops, functions.</span></div>
+<div class="card"><h3>2. Data explorer</h3><p>Analyse a small public dataset and create charts showing patterns.</p><span class="small">Skills: Pandas, NumPy, Matplotlib, statistics.</span></div>
+<div class="card"><h3>3. Prediction model</h3><p>Train a simple model on a public dataset and measure its performance.</p><span class="small">Skills: scikit-learn, regression or classification.</span></div>
+<div class="card"><h3>4. Image classifier</h3><p>Train a beginner model to classify a small set of permitted sample images.</p><span class="small">Skills: PyTorch, neural networks, evaluation.</span></div>
+<div class="card"><h3>5. FAQ chatbot</h3><p>Create a simple question-answering demo using your own notes or public documentation.</p><span class="small">Skills: Python, APIs or retrieval basics, testing.</span></div>
+<div class="card"><h3>6. Deploy a project</h3><p>Share a small demo with a clear explanation, limitations and instructions.</p><span class="small">Skills: Git, APIs, cloud or app deployment.</span></div>
+</div>
+</section>
+<section id="notes"><h2>Notes, tips and common mistakes</h2>
+<div class="grid">
+<div class="card"><h3>Study tips</h3><ul><li>Study consistently, even if it is only one focused hour.</li><li>Type the code yourself; do not only watch videos.</li><li>After each topic, explain it in simple words without looking.</li><li>Keep a notebook of new terms, errors and what fixed them.</li><li>Build small projects before moving to advanced topics.</li></ul></div>
+<div class="card"><h3>Avoid these mistakes</h3><ul><li>Collecting certificates without understanding the material.</li><li>Jumping into advanced deep learning before Python.</li><li>Copying AI-generated code without testing or understanding it.</li><li>Believing every AI model is always correct.</li><li>Paying for a course before checking whether a good free option exists.</li></ul></div>
+<div class="card"><h3>Computer requirements</h3><p>A normal computer is enough for Python, maths and beginner ML. Some deep-learning tasks need more computing power. Browser-based notebooks or cloud GPU services can help.</p><p><strong>AMD graphics note:</strong> NVIDIA CUDA requires a compatible NVIDIA GPU. An AMD Radeon GPU cannot run CUDA locally. You can still learn PyTorch and AI using CPU or supported cloud environments.</p></div>
+<div class="card"><h3>AI responsibility</h3><ul><li>Respect privacy and do not upload personal or school records.</li><li>Check model outputs; AI can make mistakes.</li><li>Use datasets and images with appropriate permissions.</li><li>Document limitations and possible bias in your projects.</li></ul></div>
+</div>
+<div class="note warn"><strong>For students:</strong> Keep your school studies strong, especially mathematics, computer science and English. Follow each platform's minimum-age and account rules. Ask a parent or guardian before making paid purchases or sharing personal information online.</div>
+</section>
+<section id="tracker"><h2>Your progress tracker</h2><p class="sub">This checklist saves progress only in this browser on this device. It is not connected to course providers.</p>
+<div class="card checklist"><strong id="count">0 of 12 milestones completed</strong><div class="progress"><div class="bar" id="bar"></div></div>
+<div id="checks">
+<label><input type="checkbox"> I can explain AI, ML, deep learning and generative AI.</label>
+<label><input type="checkbox"> I understand what GPUs and NVIDIA CUDA are.</label>
+<label><input type="checkbox"> I can use Python variables, data types and operators.</label>
+<label><input type="checkbox"> I can write conditions, loops and functions.</label>
+<label><input type="checkbox"> I can work with lists and dictionaries.</label>
+<label><input type="checkbox"> I can use a notebook environment such as Colab.</label>
+<label><input type="checkbox"> I understand basic algebra, probability and statistics.</label>
+<label><input type="checkbox"> I can analyse a dataset and make a chart.</label>
+<label><input type="checkbox"> I have trained and evaluated a basic ML model.</label>
+<label><input type="checkbox"> I understand the basics of neural networks and PyTorch.</label>
+<label><input type="checkbox"> I have built a small AI or generative AI project.</label>
+<label><input type="checkbox"> I have documented a project in GitHub.</label>
+</div></div>
+</section>
+<section id="future"><h2>Preparing for higher studies</h2><p class="sub">For an AI engineering career, a strong computer-science foundation is usually more valuable than specialising too narrowly too early.</p>
+<div class="card"><h3>Study pathways to explore later</h3><ul><li>Bachelor's degree in Computer Science and Engineering (CSE).</li><li>CSE with an AI, Machine Learning or Data Science specialisation.</li><li>BSc in Computer Science, Mathematics, Statistics or Data Science, followed by advanced AI study.</li></ul><h3>What to strengthen now</h3><ul><li>Mathematics and logical reasoning.</li><li>Programming fundamentals and problem-solving.</li><li>Communication skills: explain your code and decisions.</li><li>A small portfolio of projects you genuinely understand.</li></ul></div>
+<div class="note"><strong>Long-term mindset:</strong> AI changes quickly. Learn the foundations deeply so you can adapt when tools, frameworks and models change.</div>
+</section>
+</main>
+<footer><div class="wrap">Made as a free learning guide. Course availability, prices, prerequisites and credential rules can change; always confirm details on the official provider website. This roadmap is educational guidance, not a guarantee of admission, employment or certification.</div></footer>
+<script>
+const boxes=[...document.querySelectorAll('#checks input')],bar=document.getElementById('bar'),count=document.getElementById('count');
+function update(){const n=boxes.filter(x=>x.checked).length;bar.style.width=(n/boxes.length*100)+'%';count.textContent=n+' of '+boxes.length+' milestones completed';}
+boxes.forEach(x=>x.addEventListener('change',update));update();
+</script>
+</body></html>
